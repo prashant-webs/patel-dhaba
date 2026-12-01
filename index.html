@@ -27,7 +27,9 @@
   .about p { font-size:17px; line-height:1.75; text-align:center; max-width:760px; margin:0 auto; }
   .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:20px; }
   .card { background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 4px 16px rgba(0,0,0,.10); }
-  .card .dish { height:150px; display:flex; align-items:center; justify-content:center; font-size:64px; }
+  .card .dish { height:190px; overflow:hidden; }
+  .card .dish img { width:100%; height:100%; object-fit:cover; display:block; }
+  .card .dish.emoji { display:flex; align-items:center; justify-content:center; font-size:64px; }
   .card .c { padding:16px 18px; }
   .card h3 { color:#8d1b08; font-size:20px; margin-bottom:6px; }
   .card p { font-size:14.5px; line-height:1.6; color:#6d4c41; font-family:Arial, sans-serif; }
@@ -79,27 +81,27 @@
   <p class="sub">Made fresh, served hot</p>
   <div class="cards">
     <div class="card">
-      <div class="dish d1">🍗</div>
+      <div class="dish"><img src="butter-chicken.jpg" alt="Butter Chicken at Patel Dhaba"></div>
       <div class="c"><h3>Butter Chicken</h3><p>Our signature — tender chicken in rich, creamy tomato makhani, slow-cooked the dhaba way. The dish regulars come back for.</p></div>
     </div>
     <div class="card">
-      <div class="dish d2">🍛</div>
+      <div class="dish"><img src="biryani.jpg" alt="Chicken Biryani at Patel Dhaba"></div>
       <div class="c"><h3>Fragrant Biryani</h3><p>Slow-cooked, aromatic biryani layered with spices — a full meal on its own, best with raita and salad.</p></div>
     </div>
     <div class="card">
-      <div class="dish d3">🍢</div>
+      <div class="dish"><img src="kebabs.jpg" alt="Sizzling Kebabs at Patel Dhaba"></div>
       <div class="c"><h3>Sizzling Kebabs</h3><p>Juicy kebabs grilled fresh and served sizzling — smoky, spicy and perfect to share while the main course arrives.</p></div>
     </div>
     <div class="card">
-      <div class="dish d4">🥘</div>
+      <div class="dish"><img src="veg.jpg" alt="Veg favourites at Patel Dhaba"></div>
       <div class="c"><h3>Veg Favourites</h3><p>Plenty of vegetarian options, from paneer dishes to seasonal sabzis — the whole family eats well here.</p></div>
     </div>
     <div class="card">
-      <div class="dish d5">🥟</div>
+      <div class="dish"><img src="samosa.jpg" alt="Samosa and Gol Gappe at Patel Dhaba"></div>
       <div class="c"><h3>Samosa &amp; Gol Gappe</h3><p>Crispy samosas and tangy gol gappe — the perfect start to a dhaba meal, or a quick evening snack.</p></div>
     </div>
     <div class="card">
-      <div class="dish d6">🛵</div>
+      <div class="dish d6 emoji">🛵</div>
       <div class="c"><h3>Takeaway &amp; Delivery</h3><p>Hot food packed fresh for home or office. Call or WhatsApp your order — serving late, till 1 AM.</p></div>
     </div>
   </div>
